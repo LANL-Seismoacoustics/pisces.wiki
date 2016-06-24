@@ -4,4 +4,4 @@
 * New functionality (features) is developed in the `next` branch.
 
 
-[[/images/pisces-git-workflow-external.png|git branching model]]
+[[/images/pisces-git-workflow-external.png|git branching model width=500]]
